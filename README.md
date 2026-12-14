@@ -84,6 +84,29 @@ Welcome to my GitHub Profile 🚀
     width="95%"
 />
 </p>
+
+<!-- ================= GITHUB CONTRIBUTION DASHBOARD ================= -->
+
+<h2 align="center">📊 GitHub Contribution Dashboard</h2>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+    <img alt="SudiptaNaiya GitHub Contributions Card" src="./assets/contributions.light.svg" width="100%" />
+  </picture>
+</p>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg" />
+    <img alt="SudiptaNaiya GitHub Lifetime Contributions Card" src="./assets/lifetime.light.svg" width="100%" />
+  </picture>
+</p>
+
 <table border="0">
 <tr>
 
