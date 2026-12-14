@@ -75,16 +75,6 @@ Welcome to my GitHub Profile 🚀
   </a>
 </p>
 
-<br>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SudiptaNaiya&theme=github-dark&hide_border=true&area=true"
-    alt="SudiptaNaiya Contribution Graph"
-    width="95%"
-/>
-</p>
-
 <!-- ================= GITHUB CONTRIBUTION DASHBOARD ================= -->
 
 <h2 align="center">📊 GitHub Contribution Dashboard</h2>
